@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-11-28T02:10:06Z",
+  "run_time": "2026-11-28T18:59:30Z",
   "sources": [
     {
       "name": "tyson",
       "employer": "Tyson Foods",
       "ats": "workday",
       "ok": true,
-      "count": 710,
+      "count": 696,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
       "employer": "Fidelity Investments",
       "ats": "workday",
       "ok": true,
-      "count": 850,
+      "count": 848,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
       "employer": "Mastercard",
       "ats": "workday",
       "ok": true,
-      "count": 659,
+      "count": 649,
       "error": ""
     },
     {
@@ -46,23 +46,23 @@
       "employer": "State Street",
       "ats": "workday",
       "ok": true,
-      "count": 1140,
+      "count": 1136,
       "error": ""
     },
     {
       "name": "att",
       "employer": "AT&T",
       "ats": "workday",
-      "ok": true,
-      "count": 1141,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs failed: HTTP 429"
     },
     {
       "name": "alcon",
       "employer": "Alcon",
       "ats": "workday",
       "ok": true,
-      "count": 337,
+      "count": 336,
       "error": ""
     },
     {
@@ -118,7 +118,7 @@
       "employer": "Texas Capital",
       "ats": "workday",
       "ok": true,
-      "count": 109,
+      "count": 108,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
       "employer": "Toyota North America",
       "ats": "workday",
       "ok": true,
-      "count": 132,
+      "count": 126,
       "error": ""
     },
     {
@@ -286,7 +286,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 418,
+      "count": 417,
       "error": ""
     }
   ]

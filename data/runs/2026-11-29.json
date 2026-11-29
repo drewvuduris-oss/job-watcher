@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-11-29T00:49:43Z",
+  "run_time": "2026-11-29T19:24:34Z",
   "sources": [
     {
       "name": "tyson",
       "employer": "Tyson Foods",
       "ats": "workday",
       "ok": true,
-      "count": 696,
+      "count": 694,
       "error": ""
     },
     {
@@ -14,7 +14,7 @@
       "employer": "Blackstone",
       "ats": "workday",
       "ok": true,
-      "count": 136,
+      "count": 135,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
       "employer": "Fidelity Investments",
       "ats": "workday",
       "ok": true,
-      "count": 848,
+      "count": 846,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
       "employer": "Mastercard",
       "ats": "workday",
       "ok": true,
-      "count": 648,
+      "count": 621,
       "error": ""
     },
     {
@@ -46,7 +46,7 @@
       "employer": "State Street",
       "ats": "workday",
       "ok": true,
-      "count": 1125,
+      "count": 979,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
       "employer": "AT&T",
       "ats": "workday",
       "ok": true,
-      "count": 1134,
+      "count": 1025,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
       "employer": "Alcon",
       "ats": "workday",
       "ok": true,
-      "count": 336,
+      "count": 314,
       "error": ""
     },
     {
@@ -70,7 +70,7 @@
       "employer": "Alkami Technology",
       "ats": "workday",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 32,
+      "count": 31,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
       "employer": "McKesson",
       "ats": "workday",
       "ok": true,
-      "count": 694,
+      "count": 693,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
       "employer": "Toyota North America",
       "ats": "workday",
       "ok": true,
-      "count": 126,
+      "count": 125,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 927,
+      "count": 919,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 266,
+      "count": 262,
       "error": ""
     },
     {
@@ -238,7 +238,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 298,
+      "count": 296,
       "error": ""
     },
     {

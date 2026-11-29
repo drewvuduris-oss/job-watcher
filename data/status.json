@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-11-28T18:59:30Z",
-  "run_date": "2026-11-28",
+  "run_time": "2026-11-29T00:49:43Z",
+  "run_date": "2026-11-29",
   "first_run_date": "2026-11-10",
-  "days_with_success": 19,
-  "open": 16807,
-  "new_today": 7,
-  "removed_today": 48,
+  "days_with_success": 20,
+  "open": 16789,
+  "new_today": 4,
+  "removed_today": 22,
   "sources": [
     {
       "name": "tyson",
@@ -44,7 +44,7 @@
       "employer": "Mastercard",
       "ats": "workday",
       "ok": true,
-      "count": 649,
+      "count": 648,
       "error": ""
     },
     {
@@ -52,16 +52,16 @@
       "employer": "State Street",
       "ats": "workday",
       "ok": true,
-      "count": 1136,
+      "count": 1125,
       "error": ""
     },
     {
       "name": "att",
       "employer": "AT&T",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 1134,
+      "error": ""
     },
     {
       "name": "alcon",
@@ -108,7 +108,7 @@
       "employer": "McKesson",
       "ats": "workday",
       "ok": true,
-      "count": 693,
+      "count": 694,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 256,
+      "count": 257,
       "error": ""
     },
     {

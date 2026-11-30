@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-11-29T19:24:34Z",
-  "run_date": "2026-11-29",
+  "run_time": "2026-11-30T01:38:07Z",
+  "run_date": "2026-11-30",
   "first_run_date": "2026-11-10",
-  "days_with_success": 20,
-  "open": 16462,
-  "new_today": 9,
-  "removed_today": 357,
+  "days_with_success": 21,
+  "open": 16390,
+  "new_today": 2,
+  "removed_today": 80,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2053,
+      "count": 2052,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "employer": "Mastercard",
       "ats": "workday",
       "ok": true,
-      "count": 621,
+      "count": 607,
       "error": ""
     },
     {
@@ -52,7 +52,7 @@
       "employer": "State Street",
       "ats": "workday",
       "ok": true,
-      "count": 979,
+      "count": 947,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
       "employer": "AT&T",
       "ats": "workday",
       "ok": true,
-      "count": 1025,
+      "count": 1027,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
       "employer": "Alcon",
       "ats": "workday",
       "ok": true,
-      "count": 314,
+      "count": 301,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 150,
+      "count": 149,
       "error": ""
     },
     {
@@ -108,7 +108,7 @@
       "employer": "McKesson",
       "ats": "workday",
       "ok": true,
-      "count": 693,
+      "count": 690,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 919,
+      "count": 913,
       "error": ""
     },
     {
@@ -252,7 +252,7 @@
       "employer": "Palantir",
       "ats": "lever",
       "ok": true,
-      "count": 305,
+      "count": 301,
       "error": ""
     },
     {

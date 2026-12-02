@@ -1,162 +1,162 @@
 {
-  "run_time": "2026-12-01T00:08:47Z",
-  "run_date": "2026-12-01",
+  "run_time": "2026-12-02T09:07:59Z",
+  "run_date": "2026-12-02",
   "first_run_date": "2026-11-10",
-  "days_with_success": 22,
-  "open": 16109,
-  "new_today": 397,
-  "removed_today": 800,
+  "days_with_success": 23,
+  "open": 16045,
+  "new_today": 112,
+  "removed_today": 186,
   "sources": [
     {
       "name": "tyson",
       "employer": "Tyson Foods",
       "ats": "workday",
-      "ok": true,
-      "count": 633,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs failed: HTTP 429"
     },
     {
       "name": "blackstone",
       "employer": "Blackstone",
       "ats": "workday",
-      "ok": true,
-      "count": 137,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs failed: HTTP 429"
     },
     {
       "name": "capitalone",
       "employer": "Capital One",
       "ats": "workday",
-      "ok": true,
-      "count": 2021,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs failed: HTTP 429"
     },
     {
       "name": "fidelity",
       "employer": "Fidelity Investments",
       "ats": "workday",
-      "ok": true,
-      "count": 844,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs failed: HTTP 429"
     },
     {
       "name": "mastercard",
       "employer": "Mastercard",
       "ats": "workday",
-      "ok": true,
-      "count": 511,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs failed: HTTP 429"
     },
     {
       "name": "statestreet",
       "employer": "State Street",
       "ats": "workday",
-      "ok": true,
-      "count": 915,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs failed: HTTP 429"
     },
     {
       "name": "att",
       "employer": "AT&T",
       "ats": "workday",
-      "ok": true,
-      "count": 1050,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs failed: HTTP 429"
     },
     {
       "name": "alcon",
       "employer": "Alcon",
       "ats": "workday",
-      "ok": true,
-      "count": 290,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs failed: HTTP 429"
     },
     {
       "name": "alkami",
       "employer": "Alkami Technology",
       "ats": "workday",
-      "ok": true,
-      "count": 38,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://alkami.wd12.myworkdayjobs.com/wday/cxs/alkami/Alkami/jobs failed: HTTP 429"
     },
     {
       "name": "atmos",
       "employer": "Atmos Energy",
       "ats": "workday",
-      "ok": true,
-      "count": 33,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://atmosenergy.wd108.myworkdayjobs.com/wday/cxs/atmosenergy/External_Career_Site/jobs failed: HTTP 429"
     },
     {
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 148,
+      "count": 149,
       "error": ""
     },
     {
       "name": "kimberlyclark",
       "employer": "Kimberly-Clark",
       "ats": "workday",
-      "ok": true,
-      "count": 136,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs failed: HTTP 429"
     },
     {
       "name": "mckesson",
       "employer": "McKesson",
       "ats": "workday",
-      "ok": true,
-      "count": 673,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs failed: HTTP 429"
     },
     {
       "name": "sabre",
       "employer": "Sabre",
       "ats": "workday",
-      "ok": true,
-      "count": 87,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs failed: HTTP 429"
     },
     {
       "name": "texascapital",
       "employer": "Texas Capital",
       "ats": "workday",
-      "ok": true,
-      "count": 110,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs failed: HTTP 429"
     },
     {
       "name": "toyota",
       "employer": "Toyota North America",
       "ats": "workday",
-      "ok": true,
-      "count": 130,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs failed: HTTP 429"
     },
     {
       "name": "vistra",
       "employer": "Vistra",
       "ats": "workday",
-      "ok": true,
-      "count": 174,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs failed: HTTP 429"
     },
     {
       "name": "vizient",
       "employer": "Vizient",
       "ats": "workday",
-      "ok": true,
-      "count": 273,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://vizient.wd1.myworkdayjobs.com/wday/cxs/vizient/vizient_careers/jobs failed: HTTP 429"
     },
     {
       "name": "ti",
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 889,
+      "count": 880,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 2420,
+      "count": 2366,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 82,
+      "count": 80,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 253,
+      "count": 260,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 202,
+      "count": 203,
       "error": ""
     },
     {
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 163,
+      "count": 178,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 767,
+      "count": 764,
       "error": ""
     },
     {
@@ -244,7 +244,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 289,
+      "count": 282,
       "error": ""
     },
     {
@@ -252,7 +252,7 @@
       "employer": "Palantir",
       "ats": "lever",
       "ok": true,
-      "count": 299,
+      "count": 302,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
       "employer": "Match Group",
       "ats": "lever",
       "ok": true,
-      "count": 73,
+      "count": 76,
       "error": ""
     },
     {
@@ -276,7 +276,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 182,
+      "count": 181,
       "error": ""
     },
     {
@@ -284,7 +284,7 @@
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 965,
+      "count": 952,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 411,
+      "count": 407,
       "error": ""
     }
   ]

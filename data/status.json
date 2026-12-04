@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-03T13:34:58Z",
-  "run_date": "2026-12-03",
+  "run_time": "2026-12-04T19:47:15Z",
+  "run_date": "2026-12-04",
   "first_run_date": "2026-11-10",
-  "days_with_success": 24,
-  "open": 15956,
-  "new_today": 91,
-  "removed_today": 186,
+  "days_with_success": 25,
+  "open": 15915,
+  "new_today": 135,
+  "removed_today": 190,
   "sources": [
     {
       "name": "tyson",
@@ -83,16 +83,16 @@
       "name": "atmos",
       "employer": "Atmos Energy",
       "ats": "workday",
-      "ok": true,
-      "count": 35,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://atmosenergy.wd108.myworkdayjobs.com/wday/cxs/atmosenergy/External_Career_Site/jobs failed: HTTP 429"
     },
     {
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 148,
+      "count": 150,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 879,
+      "count": 874,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 2321,
+      "count": 2264,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 225,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 274,
+      "count": 259,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 258,
+      "count": 261,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 221,
+      "count": 223,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 203,
+      "count": 206,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 758,
+      "count": 752,
       "error": ""
     },
     {
@@ -244,7 +244,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 280,
+      "count": 295,
       "error": ""
     },
     {
@@ -252,7 +252,7 @@
       "employer": "Palantir",
       "ats": "lever",
       "ok": true,
-      "count": 304,
+      "count": 302,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
       "employer": "Match Group",
       "ats": "lever",
       "ok": true,
-      "count": 73,
+      "count": 74,
       "error": ""
     },
     {
@@ -276,23 +276,23 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 175,
+      "count": 177,
       "error": ""
     },
     {
       "name": "servicenow",
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
-      "ok": true,
-      "count": 935,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: board returned no postings"
     },
     {
       "name": "wise",
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 393,
+      "count": 401,
       "error": ""
     }
   ]

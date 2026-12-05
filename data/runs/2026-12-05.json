@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-05T02:04:51Z",
+  "run_time": "2026-12-05T19:23:03Z",
   "sources": [
     {
       "name": "tyson",
@@ -21,9 +21,9 @@
       "name": "capitalone",
       "employer": "Capital One",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 2037,
+      "error": ""
     },
     {
       "name": "fidelity",
@@ -69,25 +69,25 @@
       "name": "alkami",
       "employer": "Alkami Technology",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://alkami.wd12.myworkdayjobs.com/wday/cxs/alkami/Alkami/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 35,
+      "error": ""
     },
     {
       "name": "atmos",
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 39,
+      "count": 38,
       "error": ""
     },
     {
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 150,
+      "error": ""
     },
     {
       "name": "kimberlyclark",
@@ -117,9 +117,9 @@
       "name": "texascapital",
       "employer": "Texas Capital",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://texascapitalbank.wd12.myworkdayjobs.com/wday/cxs/texascapitalbank/Careers/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 109,
+      "error": ""
     },
     {
       "name": "toyota",
@@ -166,7 +166,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 226,
+      "count": 225,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 262,
+      "count": 260,
       "error": ""
     },
     {
@@ -214,7 +214,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 182,
+      "count": 181,
       "error": ""
     },
     {
@@ -286,7 +286,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 402,
+      "count": 399,
       "error": ""
     }
   ]

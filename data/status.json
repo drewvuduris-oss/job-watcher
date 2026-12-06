@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-05T19:23:03Z",
-  "run_date": "2026-12-05",
+  "run_time": "2026-12-06T01:14:46Z",
+  "run_date": "2026-12-06",
   "first_run_date": "2026-11-10",
-  "days_with_success": 26,
+  "days_with_success": 27,
   "open": 15918,
-  "new_today": 203,
-  "removed_today": 226,
+  "new_today": 2,
+  "removed_today": 2,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2037,
+      "count": 2038,
       "error": ""
     },
     {
@@ -91,9 +91,9 @@
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": true,
-      "count": 150,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
     },
     {
       "name": "kimberlyclark",
@@ -172,7 +172,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 225,
+      "count": 226,
       "error": ""
     },
     {
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 181,
+      "count": 179,
       "error": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-06T01:14:46Z",
+  "run_time": "2026-12-06T19:22:32Z",
   "sources": [
     {
       "name": "tyson",
@@ -22,7 +22,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2038,
+      "count": 2034,
       "error": ""
     },
     {
@@ -85,9 +85,9 @@
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 148,
+      "error": ""
     },
     {
       "name": "kimberlyclark",
@@ -150,7 +150,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 876,
+      "count": 875,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 750,
+      "count": 751,
       "error": ""
     },
     {
@@ -238,7 +238,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 293,
+      "count": 294,
       "error": ""
     },
     {

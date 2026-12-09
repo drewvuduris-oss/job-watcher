@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-08T22:28:04Z",
-  "run_date": "2026-12-08",
+  "run_time": "2026-12-09T04:18:46Z",
+  "run_date": "2026-12-09",
   "first_run_date": "2026-11-10",
-  "days_with_success": 29,
-  "open": 15776,
-  "new_today": 256,
-  "removed_today": 420,
+  "days_with_success": 30,
+  "open": 15778,
+  "new_today": 18,
+  "removed_today": 23,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2052,
+      "count": 2059,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 134,
+      "count": 136,
       "error": ""
     },
     {
@@ -115,9 +115,9 @@
       "name": "sabre",
       "employer": "Sabre",
       "ats": "workday",
-      "ok": true,
-      "count": 90,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs failed: HTTP 429"
     },
     {
       "name": "texascapital",
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 863,
+      "count": 864,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 2170,
+      "count": 2163,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 261,
+      "count": 264,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 76,
+      "count": 75,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 256,
+      "count": 255,
       "error": ""
     },
     {
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 178,
+      "count": 179,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 61,
+      "count": 60,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 740,
+      "count": 738,
       "error": ""
     },
     {
@@ -252,7 +252,7 @@
       "employer": "Palantir",
       "ats": "lever",
       "ok": true,
-      "count": 307,
+      "count": 308,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 141,
+      "count": 139,
       "error": ""
     },
     {
@@ -276,7 +276,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 185,
+      "count": 187,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 381,
+      "count": 380,
       "error": ""
     }
   ]

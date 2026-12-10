@@ -1,0 +1,293 @@
+{
+  "run_time": "2026-12-10T01:34:36Z",
+  "sources": [
+    {
+      "name": "tyson",
+      "employer": "Tyson Foods",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs failed: HTTP 429"
+    },
+    {
+      "name": "blackstone",
+      "employer": "Blackstone",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "capitalone",
+      "employer": "Capital One",
+      "ats": "workday",
+      "ok": true,
+      "count": 2088,
+      "error": ""
+    },
+    {
+      "name": "fidelity",
+      "employer": "Fidelity Investments",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "mastercard",
+      "employer": "Mastercard",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "statestreet",
+      "employer": "State Street",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs failed: HTTP 429"
+    },
+    {
+      "name": "att",
+      "employer": "AT&T",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://att.wd1.myworkdayjobs.com/wday/cxs/att/ATTGeneral/jobs failed: HTTP 429"
+    },
+    {
+      "name": "alcon",
+      "employer": "Alcon",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://alcon.wd5.myworkdayjobs.com/wday/cxs/alcon/careers_alcon/jobs failed: HTTP 429"
+    },
+    {
+      "name": "alkami",
+      "employer": "Alkami Technology",
+      "ats": "workday",
+      "ok": true,
+      "count": 36,
+      "error": ""
+    },
+    {
+      "name": "atmos",
+      "employer": "Atmos Energy",
+      "ats": "workday",
+      "ok": true,
+      "count": 36,
+      "error": ""
+    },
+    {
+      "name": "goosehead",
+      "employer": "Goosehead Insurance",
+      "ats": "workday",
+      "ok": true,
+      "count": 139,
+      "error": ""
+    },
+    {
+      "name": "kimberlyclark",
+      "employer": "Kimberly-Clark",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://kimberlyclark.wd1.myworkdayjobs.com/wday/cxs/kimberlyclark/GLOBAL/jobs failed: HTTP 429"
+    },
+    {
+      "name": "mckesson",
+      "employer": "McKesson",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://mckesson.wd3.myworkdayjobs.com/wday/cxs/mckesson/External_Careers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "sabre",
+      "employer": "Sabre",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs failed: HTTP 429"
+    },
+    {
+      "name": "texascapital",
+      "employer": "Texas Capital",
+      "ats": "workday",
+      "ok": true,
+      "count": 112,
+      "error": ""
+    },
+    {
+      "name": "toyota",
+      "employer": "Toyota North America",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs failed: HTTP 429"
+    },
+    {
+      "name": "vistra",
+      "employer": "Vistra",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://vst.wd5.myworkdayjobs.com/wday/cxs/vst/vistra_careers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "vizient",
+      "employer": "Vizient",
+      "ats": "workday",
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://vizient.wd1.myworkdayjobs.com/wday/cxs/vizient/vizient_careers/jobs failed: HTTP 429"
+    },
+    {
+      "name": "ti",
+      "employer": "Texas Instruments",
+      "ats": "oracle",
+      "ok": true,
+      "count": 864,
+      "error": ""
+    },
+    {
+      "name": "tenet",
+      "employer": "Tenet Healthcare",
+      "ats": "oracle",
+      "ok": true,
+      "count": 2118,
+      "error": ""
+    },
+    {
+      "name": "affirm",
+      "employer": "Affirm",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 225,
+      "error": ""
+    },
+    {
+      "name": "brex",
+      "employer": "Brex",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 271,
+      "error": ""
+    },
+    {
+      "name": "carta",
+      "employer": "Carta",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 68,
+      "error": ""
+    },
+    {
+      "name": "coinbase",
+      "employer": "Coinbase",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 253,
+      "error": ""
+    },
+    {
+      "name": "janestreet",
+      "employer": "Jane Street",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 222,
+      "error": ""
+    },
+    {
+      "name": "point72",
+      "employer": "Point72",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 200,
+      "error": ""
+    },
+    {
+      "name": "robinhood",
+      "employer": "Robinhood",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 184,
+      "error": ""
+    },
+    {
+      "name": "sofi",
+      "employer": "SoFi",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 60,
+      "error": ""
+    },
+    {
+      "name": "stripe",
+      "employer": "Stripe",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 739,
+      "error": ""
+    },
+    {
+      "name": "toast",
+      "employer": "Toast",
+      "ats": "greenhouse",
+      "ok": true,
+      "count": 275,
+      "error": ""
+    },
+    {
+      "name": "palantir",
+      "employer": "Palantir",
+      "ats": "lever",
+      "ok": true,
+      "count": 309,
+      "error": ""
+    },
+    {
+      "name": "matchgroup",
+      "employer": "Match Group",
+      "ats": "lever",
+      "ok": true,
+      "count": 74,
+      "error": ""
+    },
+    {
+      "name": "plaid",
+      "employer": "Plaid",
+      "ats": "ashby",
+      "ok": true,
+      "count": 138,
+      "error": ""
+    },
+    {
+      "name": "ramp",
+      "employer": "Ramp",
+      "ats": "ashby",
+      "ok": true,
+      "count": 188,
+      "error": ""
+    },
+    {
+      "name": "servicenow",
+      "employer": "ServiceNow",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 2,
+      "error": ""
+    },
+    {
+      "name": "wise",
+      "employer": "Wise",
+      "ats": "smartrecruiters",
+      "ok": true,
+      "count": 386,
+      "error": ""
+    }
+  ]
+}

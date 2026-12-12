@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-11T04:30:01Z",
-  "run_date": "2026-12-11",
+  "run_time": "2026-12-12T04:19:38Z",
+  "run_date": "2026-12-12",
   "first_run_date": "2026-11-10",
-  "days_with_success": 32,
-  "open": 14773,
-  "new_today": 183,
-  "removed_today": 288,
+  "days_with_success": 33,
+  "open": 14722,
+  "new_today": 101,
+  "removed_today": 163,
   "sources": [
     {
       "name": "tyson",
@@ -19,16 +19,16 @@
       "name": "blackstone",
       "employer": "Blackstone",
       "ats": "workday",
-      "ok": true,
-      "count": 137,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs failed: HTTP 429"
     },
     {
       "name": "capitalone",
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2079,
+      "count": 2080,
       "error": ""
     },
     {
@@ -84,16 +84,16 @@
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": true,
-      "count": 141,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
     },
     {
       "name": "kimberlyclark",
@@ -124,16 +124,16 @@
       "employer": "Texas Capital",
       "ats": "workday",
       "ok": true,
-      "count": 113,
+      "count": 116,
       "error": ""
     },
     {
       "name": "toyota",
       "employer": "Toyota North America",
       "ats": "workday",
-      "ok": true,
-      "count": 119,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs failed: HTTP 429"
     },
     {
       "name": "vistra",
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 867,
+      "count": 853,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 2079,
+      "count": 2049,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 220,
+      "count": 222,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 278,
+      "count": 285,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
       "employer": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "count": 67,
+      "count": 64,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 251,
+      "count": 243,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 222,
+      "count": 220,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 58,
+      "count": 60,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 726,
+      "count": 733,
       "error": ""
     },
     {
@@ -244,7 +244,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 278,
+      "count": 268,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 142,
+      "count": 139,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 377,
+      "count": 373,
       "error": ""
     }
   ]

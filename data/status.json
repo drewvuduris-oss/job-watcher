@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-12T04:19:38Z",
-  "run_date": "2026-12-12",
+  "run_time": "2026-12-13T03:02:08Z",
+  "run_date": "2026-12-13",
   "first_run_date": "2026-11-10",
-  "days_with_success": 33,
-  "open": 14722,
-  "new_today": 101,
-  "removed_today": 163,
+  "days_with_success": 34,
+  "open": 14717,
+  "new_today": 5,
+  "removed_today": 11,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2080,
+      "count": 2077,
       "error": ""
     },
     {
@@ -84,16 +84,16 @@
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": ""
     },
     {
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 140,
+      "error": ""
     },
     {
       "name": "kimberlyclark",
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 853,
+      "count": 851,
       "error": ""
     },
     {
@@ -196,7 +196,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 243,
+      "count": 245,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 733,
+      "count": 732,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 373,
+      "count": 374,
       "error": ""
     }
   ]

@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-13T03:02:08Z",
-  "run_date": "2026-12-13",
+  "run_time": "2026-12-14T02:32:06Z",
+  "run_date": "2026-12-14",
   "first_run_date": "2026-11-10",
-  "days_with_success": 34,
-  "open": 14717,
-  "new_today": 5,
-  "removed_today": 11,
+  "days_with_success": 35,
+  "open": 14706,
+  "new_today": 4,
+  "removed_today": 17,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2077,
+      "count": 2074,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 851,
+      "count": 850,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "employer": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "count": 285,
+      "count": 288,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
       "employer": "Point72",
       "ats": "greenhouse",
       "ok": true,
-      "count": 199,
+      "count": 198,
       "error": ""
     },
     {
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 188,
+      "count": 181,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 732,
+      "count": 730,
       "error": ""
     },
     {
@@ -244,7 +244,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 268,
+      "count": 267,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 374,
+      "count": 375,
       "error": ""
     }
   ]

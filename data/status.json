@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-19T15:57:11Z",
-  "run_date": "2026-12-19",
+  "run_time": "2026-12-20T16:13:46Z",
+  "run_date": "2026-12-20",
   "first_run_date": "2026-11-10",
-  "days_with_success": 40,
-  "open": 14391,
-  "new_today": 82,
-  "removed_today": 125,
+  "days_with_success": 41,
+  "open": 14389,
+  "new_today": 1,
+  "removed_today": 4,
   "sources": [
     {
       "name": "tyson",
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 790,
+      "count": 788,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 1889,
+      "count": 1888,
       "error": ""
     },
     {
@@ -172,7 +172,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 219,
+      "count": 218,
       "error": ""
     },
     {
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 214,
+      "count": 215,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 319,
+      "count": 320,
       "error": ""
     }
   ]

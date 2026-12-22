@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-22T01:52:14Z",
+  "run_time": "2026-12-22T18:01:55Z",
   "sources": [
     {
       "name": "tyson",
@@ -22,7 +22,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2005,
+      "count": 1991,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 33,
+      "count": 35,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 137,
+      "count": 134,
       "error": ""
     },
     {
@@ -125,9 +125,9 @@
       "name": "toyota",
       "employer": "Toyota North America",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 91,
+      "error": ""
     },
     {
       "name": "vistra",
@@ -158,7 +158,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 1867,
+      "count": 1861,
       "error": ""
     },
     {
@@ -166,7 +166,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 212,
+      "count": 211,
       "error": ""
     },
     {
@@ -190,7 +190,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 219,
+      "count": 220,
       "error": ""
     },
     {
@@ -214,7 +214,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 216,
+      "count": 217,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 71,
+      "count": 70,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 732,
+      "count": 731,
       "error": ""
     },
     {
@@ -238,7 +238,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 322,
+      "count": 318,
       "error": ""
     },
     {
@@ -254,7 +254,7 @@
       "employer": "Match Group",
       "ats": "lever",
       "ok": true,
-      "count": 68,
+      "count": 67,
       "error": ""
     },
     {
@@ -262,7 +262,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 128,
+      "count": 127,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 181,
+      "count": 180,
       "error": ""
     },
     {
@@ -286,7 +286,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 304,
+      "count": 288,
       "error": ""
     }
   ]

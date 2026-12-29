@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-12-29T02:36:07Z",
+  "run_time": "2026-12-29T18:56:38Z",
   "run_date": "2026-12-29",
   "first_run_date": "2026-11-10",
   "days_with_success": 50,
-  "open": 14036,
-  "new_today": 7,
-  "removed_today": 14,
+  "open": 14014,
+  "new_today": 30,
+  "removed_today": 62,
   "sources": [
     {
       "name": "tyson",
@@ -28,7 +28,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 1956,
+      "count": 1953,
       "error": ""
     },
     {
@@ -76,7 +76,7 @@
       "employer": "Alkami Technology",
       "ats": "workday",
       "ok": true,
-      "count": 36,
+      "count": 35,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
       "employer": "Atmos Energy",
       "ats": "workday",
       "ok": true,
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
@@ -124,7 +124,7 @@
       "employer": "Texas Capital",
       "ats": "workday",
       "ok": true,
-      "count": 97,
+      "count": 95,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 761,
+      "count": 758,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 1779,
+      "count": 1765,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
       "employer": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "count": 75,
+      "count": 77,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
       "employer": "Match Group",
       "ats": "lever",
       "ok": true,
-      "count": 62,
+      "count": 64,
       "error": ""
     },
     {
@@ -268,7 +268,7 @@
       "employer": "Plaid",
       "ats": "ashby",
       "ok": true,
-      "count": 126,
+      "count": 124,
       "error": ""
     },
     {
@@ -292,7 +292,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 264,
+      "count": 262,
       "error": ""
     }
   ]

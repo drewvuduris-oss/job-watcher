@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-31T00:39:36Z",
+  "run_time": "2026-12-31T18:52:53Z",
   "sources": [
     {
       "name": "tyson",
@@ -22,7 +22,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 1935,
+      "count": 1931,
       "error": ""
     },
     {
@@ -86,7 +86,7 @@
       "employer": "Goosehead Insurance",
       "ats": "workday",
       "ok": true,
-      "count": 129,
+      "count": 128,
       "error": ""
     },
     {
@@ -118,16 +118,16 @@
       "employer": "Texas Capital",
       "ats": "workday",
       "ok": true,
-      "count": 96,
+      "count": 97,
       "error": ""
     },
     {
       "name": "toyota",
       "employer": "Toyota North America",
       "ats": "workday",
-      "ok": true,
-      "count": 83,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "SourceError: POST https://toyota.wd503.myworkdayjobs.com/wday/cxs/toyota/TMNA/jobs failed: HTTP 429"
     },
     {
       "name": "vistra",
@@ -150,7 +150,7 @@
       "employer": "Texas Instruments",
       "ats": "oracle",
       "ok": true,
-      "count": 752,
+      "count": 727,
       "error": ""
     },
     {
@@ -158,7 +158,7 @@
       "employer": "Tenet Healthcare",
       "ats": "oracle",
       "ok": true,
-      "count": 1721,
+      "count": 1711,
       "error": ""
     },
     {
@@ -166,7 +166,7 @@
       "employer": "Affirm",
       "ats": "greenhouse",
       "ok": true,
-      "count": 195,
+      "count": 194,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
       "employer": "Jane Street",
       "ats": "greenhouse",
       "ok": true,
-      "count": 212,
+      "count": 213,
       "error": ""
     },
     {
@@ -214,7 +214,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 215,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 718,
+      "count": 717,
       "error": ""
     },
     {
@@ -238,7 +238,7 @@
       "employer": "Toast",
       "ats": "greenhouse",
       "ok": true,
-      "count": 289,
+      "count": 288,
       "error": ""
     },
     {
@@ -286,7 +286,7 @@
       "employer": "Wise",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 261,
+      "count": 257,
       "error": ""
     }
   ]

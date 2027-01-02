@@ -1,11 +1,11 @@
 {
-  "run_time": "2027-01-01T18:54:34Z",
-  "run_date": "2027-01-01",
+  "run_time": "2027-01-02T00:55:41Z",
+  "run_date": "2027-01-02",
   "first_run_date": "2026-11-10",
-  "days_with_success": 53,
+  "days_with_success": 54,
   "open": 13835,
-  "new_today": 20,
-  "removed_today": 64,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "tyson",
@@ -91,9 +91,9 @@
       "name": "goosehead",
       "employer": "Goosehead Insurance",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "SourceError: POST https://goosehead.wd503.myworkdayjobs.com/wday/cxs/goosehead/Careers/jobs failed: HTTP 429"
+      "ok": true,
+      "count": 128,
+      "error": ""
     },
     {
       "name": "kimberlyclark",
@@ -220,7 +220,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 200,
+      "count": 201,
       "error": ""
     },
     {
@@ -236,7 +236,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 717,
+      "count": 716,
       "error": ""
     },
     {
